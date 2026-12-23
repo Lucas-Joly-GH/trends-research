@@ -1,354 +1,36 @@
 {
  "meta": {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "window_start": "2026-01-02",
-  "sessions": 252,
+  "sessions": 253,
   "equity_start": 100000000.0,
-  "equity_end": 122316508.7,
-  "net_ann_ret": 0.1715,
-  "net_cagr": 0.227082,
-  "cagr_trading": 0.181545,
-  "window_ret_trading": 0.181954,
-  "window_ret_interest": 0.041212,
-  "net_ann_vol": 0.096126,
-  "net_sharpe": 1.7841,
+  "equity_end": 122388859.86,
+  "net_ann_ret": 0.171298,
+  "net_cagr": 0.226824,
+  "cagr_trading": 0.181328,
+  "window_ret_trading": 0.182529,
+  "window_ret_interest": 0.041359,
+  "net_ann_vol": 0.095936,
+  "net_sharpe": 1.7856,
   "max_drawdown": -0.056022,
-  "cost_ann": 0.015218,
-  "cost_window_USD": 1635182.0,
-  "interest_ann": 0.037839,
-  "n_positions": 62,
-  "updated_at": "2026-12-22T16:41:17+00:00",
-  "generated_at": "2026-12-22T16:41:17+00:00"
+  "cost_ann": 0.015196,
+  "cost_window_USD": 1639759.69,
+  "interest_ann": 0.037811,
+  "n_positions": 61,
+  "updated_at": "2026-12-23T17:55:12+00:00",
+  "generated_at": "2026-12-23T17:55:13+00:00"
  },
  "executed": [
-  {
-   "instrument": "6C",
-   "contract": "6C-2027H",
-   "action": "SELL",
-   "quantity": 29.0,
-   "kind": "RESIZE",
-   "fill_open": 0.69615,
-   "decision_close": 0.6963,
-   "trading_cost_USD": 217.5,
-   "realised_pnl_USD": 0.0
-  },
-  {
-   "instrument": "6M",
-   "contract": "6M-2027H",
-   "action": "SELL",
-   "quantity": 17.0,
-   "kind": "RESIZE",
-   "fill_open": 0.04944,
-   "decision_close": 0.04942,
-   "trading_cost_USD": 85.0,
-   "realised_pnl_USD": -3980.8267358086046
-  },
-  {
-   "instrument": "BRN",
-   "contract": "BRN-2027H",
-   "action": "BUY",
-   "quantity": 2.0,
-   "kind": "RESIZE",
-   "fill_open": 88.41,
-   "decision_close": 87.8,
-   "trading_cost_USD": 15.0,
-   "realised_pnl_USD": 0.0
-  },
-  {
-   "instrument": "CC",
-   "contract": "CC-2027H",
-   "action": "BUY",
-   "quantity": 11.0,
-   "kind": "RESIZE",
-   "fill_open": 5576.0,
-   "decision_close": 5575.0,
-   "trading_cost_USD": 82.5,
-   "realised_pnl_USD": -48506.76470588235
-  },
-  {
-   "instrument": "CL",
-   "contract": "CL-2027G",
-   "action": "BUY",
-   "quantity": 1.0,
-   "kind": "RESIZE",
-   "fill_open": 81.26,
-   "decision_close": 80.69,
-   "trading_cost_USD": 7.5,
-   "realised_pnl_USD": 0.0
-  },
-  {
-   "instrument": "EMD",
-   "contract": "EMD-2027H",
-   "action": "SELL",
-   "quantity": 1.0,
-   "kind": "RESIZE",
-   "fill_open": 3591.1,
-   "decision_close": 3591.9,
-   "trading_cost_USD": 17.5,
-   "realised_pnl_USD": 5668.380952380963
-  },
-  {
-   "instrument": "EUA",
-   "contract": "EUA-2027Z",
-   "action": "BUY",
-   "quantity": 3.0,
-   "kind": "RESIZE",
-   "fill_open": 88.2,
-   "decision_close": 88.34,
-   "trading_cost_USD": 40.04909137887579,
-   "realised_pnl_USD": -16450.65413681065
-  },
-  {
-   "instrument": "FESX9",
-   "contract": "FESX9-2027H",
-   "action": "BUY",
-   "quantity": 10.0,
-   "kind": "RESIZE",
-   "fill_open": 6154.0,
-   "decision_close": 6151.0,
-   "trading_cost_USD": 80.09818275775157,
-   "realised_pnl_USD": 0.0
-  },
-  {
-   "instrument": "GF",
-   "contract": "GF-2027H",
-   "action": "BUY",
-   "quantity": 16.0,
-   "kind": "ROLL_IN",
-   "fill_open": 317.325,
-   "decision_close": 312.825,
-   "trading_cost_USD": 340.0,
-   "realised_pnl_USD": 0.0
-  },
-  {
-   "instrument": "GF",
-   "contract": "GF-2027F",
-   "action": "SELL",
-   "quantity": 12.0,
-   "kind": "ROLL_OUT",
-   "fill_open": 317.325,
-   "decision_close": 312.825,
-   "trading_cost_USD": 255.0,
-   "realised_pnl_USD": 30000.0
-  },
-  {
-   "instrument": "KC",
-   "contract": "KC-2027H",
-   "action": "BUY",
-   "quantity": 4.0,
-   "kind": "RESIZE",
-   "fill_open": 286.15,
-   "decision_close": 286.3,
-   "trading_cost_USD": 85.0,
-   "realised_pnl_USD": -25422.115384615376
-  },
-  {
-   "instrument": "LE",
-   "contract": "LE-2027G",
-   "action": "BUY",
-   "quantity": 12.0,
-   "kind": "RESIZE",
-   "fill_open": 223.3,
-   "decision_close": 221.425,
-   "trading_cost_USD": 150.0,
-   "realised_pnl_USD": -20856.750176263187
-  },
-  {
-   "instrument": "LEU9",
-   "contract": "LEU9-2027H",
-   "action": "BUY",
-   "quantity": 58.0,
-   "kind": "RESIZE",
-   "fill_open": 96.92,
-   "decision_close": 96.92,
-   "trading_cost_USD": 541.9977033274523,
-   "realised_pnl_USD": 0.0
-  },
-  {
-   "instrument": "LLG",
-   "contract": "LLG-2027H",
-   "action": "BUY",
-   "quantity": 17.0,
-   "kind": "RESIZE",
-   "fill_open": 88.1,
-   "decision_close": 88.06,
-   "trading_cost_USD": 162.9889475127994,
-   "realised_pnl_USD": 0.0
-  },
-  {
-   "instrument": "NG",
-   "contract": "NG-2027F",
-   "action": "SELL",
-   "quantity": 3.0,
-   "kind": "RESIZE",
-   "fill_open": 3.56,
-   "decision_close": 3.571,
-   "trading_cost_USD": 22.5,
-   "realised_pnl_USD": -14880.517235048559
-  },
-  {
-   "instrument": "NIY",
-   "contract": "NIY-2027H",
-   "action": "BUY",
-   "quantity": 3.0,
-   "kind": "RESIZE",
-   "fill_open": 61410.0,
-   "decision_close": 61465.0,
-   "trading_cost_USD": 55.65160287012364,
-   "realised_pnl_USD": 0.0
-  },
-  {
-   "instrument": "NQ",
-   "contract": "NQ-2027H",
-   "action": "BUY",
-   "quantity": 1.0,
-   "kind": "RESIZE",
-   "fill_open": 28126.0,
-   "decision_close": 28118.25,
-   "trading_cost_USD": 5.0,
-   "realised_pnl_USD": 0.0
-  },
-  {
-   "instrument": "PL",
-   "contract": "PL-2027F",
-   "action": "BUY",
-   "quantity": 9.0,
-   "kind": "RESIZE",
-   "fill_open": 1320.0,
-   "decision_close": 1320.6,
-   "trading_cost_USD": 67.5,
-   "realised_pnl_USD": 79340.78518971846
-  },
-  {
-   "instrument": "RS",
-   "contract": "RS-2027H",
-   "action": "SELL",
-   "quantity": 56.0,
-   "kind": "RESIZE",
-   "fill_open": 781.5,
-   "decision_close": 784.6,
-   "trading_cost_USD": 252.33186825435428,
-   "realised_pnl_USD": 4334.345247340634
-  },
-  {
-   "instrument": "SB",
-   "contract": "SB-2027H",
-   "action": "SELL",
-   "quantity": 5.0,
-   "kind": "RESIZE",
-   "fill_open": 17.67,
-   "decision_close": 17.75,
-   "trading_cost_USD": 40.5,
-   "realised_pnl_USD": 0.0
-  },
-  {
-   "instrument": "SO3",
-   "contract": "SO3-2027H",
-   "action": "BUY",
-   "quantity": 73.0,
-   "kind": "RESIZE",
-   "fill_open": 95.63,
-   "decision_close": 95.63,
-   "trading_cost_USD": 524.9202868426922,
-   "realised_pnl_USD": 0.0
-  },
-  {
-   "instrument": "SR3",
-   "contract": "SR3-2027H",
-   "action": "BUY",
-   "quantity": 273.0,
-   "kind": "RESIZE",
-   "fill_open": 95.39,
-   "decision_close": 95.39,
-   "trading_cost_USD": 1535.625,
-   "realised_pnl_USD": 0.0
-  },
-  {
-   "instrument": "UB",
-   "contract": "UB-2027H",
-   "action": "BUY",
-   "quantity": 16.0,
-   "kind": "RESIZE",
-   "fill_open": 108.0312,
-   "decision_close": 107.9688,
-   "trading_cost_USD": 290.0,
-   "realised_pnl_USD": 0.0
-  },
-  {
-   "instrument": "VX",
-   "contract": "VX-2027F",
-   "action": "SELL",
-   "quantity": 6.0,
-   "kind": "RESIZE",
-   "fill_open": 19.65,
-   "decision_close": 19.6035,
-   "trading_cost_USD": 240.0,
-   "realised_pnl_USD": 0.0
-  },
-  {
-   "instrument": "YAP4",
-   "contract": "YAP4-2027H",
-   "action": "SELL",
-   "quantity": 23.0,
-   "kind": "RESIZE",
-   "fill_open": 8850.0,
-   "decision_close": 8779.0,
-   "trading_cost_USD": 237.9287877411841,
-   "realised_pnl_USD": 0.0
-  },
-  {
-   "instrument": "ZB",
-   "contract": "ZB-2027H",
-   "action": "SELL",
-   "quantity": 12.0,
-   "kind": "RESIZE",
-   "fill_open": 106.5312,
-   "decision_close": 106.4688,
-   "trading_cost_USD": 217.5,
-   "realised_pnl_USD": -21778.265546218485
-  },
-  {
-   "instrument": "ZL",
-   "contract": "ZL-2027H",
-   "action": "BUY",
-   "quantity": 2.0,
-   "kind": "RESIZE",
-   "fill_open": 59.09,
-   "decision_close": 59.04,
-   "trading_cost_USD": 11.0,
-   "realised_pnl_USD": 0.0
-  },
-  {
-   "instrument": "ZM",
-   "contract": "ZM-2027H",
-   "action": "SELL",
-   "quantity": 11.0,
-   "kind": "RESIZE",
-   "fill_open": 341.5,
-   "decision_close": 341.0,
-   "trading_cost_USD": 82.5,
-   "realised_pnl_USD": 0.0
-  },
-  {
-   "instrument": "ZT",
-   "contract": "ZT-2027H",
-   "action": "SELL",
-   "quantity": 53.0,
-   "kind": "RESIZE",
-   "fill_open": 101.8125,
-   "decision_close": 101.8125,
-   "trading_cost_USD": 339.46500000000003,
-   "realised_pnl_USD": 0.0
-  }
- ],
- "pending": [
   {
    "instrument": "6M",
    "contract": "6M-2027H",
    "action": "SELL",
    "quantity": 18.0,
    "kind": "RESIZE",
-   "decision_close": 0.04994
+   "fill_open": 0.04989,
+   "decision_close": 0.04994,
+   "trading_cost_USD": 90.0,
+   "realised_pnl_USD": -4594.993014385573
   },
   {
    "instrument": "CC",
@@ -356,7 +38,10 @@
    "action": "BUY",
    "quantity": 7.0,
    "kind": "RESIZE",
-   "decision_close": 5710.0
+   "fill_open": 5761.0,
+   "decision_close": 5710.0,
+   "trading_cost_USD": 52.5,
+   "realised_pnl_USD": -33999.68030690537
   },
   {
    "instrument": "EMD",
@@ -364,7 +49,10 @@
    "action": "BUY",
    "quantity": 1.0,
    "kind": "RESIZE",
-   "decision_close": 3601.3
+   "fill_open": 3604.2,
+   "decision_close": 3601.3,
+   "trading_cost_USD": 17.5,
+   "realised_pnl_USD": 0.0
   },
   {
    "instrument": "ES",
@@ -372,7 +60,10 @@
    "action": "BUY",
    "quantity": 1.0,
    "kind": "RESIZE",
-   "decision_close": 7414.75
+   "fill_open": 7416.0,
+   "decision_close": 7414.75,
+   "trading_cost_USD": 8.75,
+   "realised_pnl_USD": 0.0
   },
   {
    "instrument": "ETH",
@@ -380,7 +71,10 @@
    "action": "SELL",
    "quantity": 32.0,
    "kind": "ROLL_IN",
-   "decision_close": 1474.0
+   "fill_open": 1482.0,
+   "decision_close": 1474.0,
+   "trading_cost_USD": 880.0,
+   "realised_pnl_USD": 0.0
   },
   {
    "instrument": "ETH",
@@ -388,7 +82,10 @@
    "action": "BUY",
    "quantity": 32.0,
    "kind": "ROLL_OUT",
-   "decision_close": 1474.0
+   "fill_open": 1482.0,
+   "decision_close": 1474.0,
+   "trading_cost_USD": 880.0,
+   "realised_pnl_USD": 333500.0
   },
   {
    "instrument": "EUA",
@@ -396,7 +93,10 @@
    "action": "BUY",
    "quantity": 1.0,
    "kind": "RESIZE",
-   "decision_close": 89.0
+   "fill_open": 89.0,
+   "decision_close": 89.0,
+   "trading_cost_USD": 13.370996456850365,
+   "realised_pnl_USD": -5363.719102139922
   },
   {
    "instrument": "FDAX9",
@@ -404,7 +104,32 @@
    "action": "BUY",
    "quantity": 1.0,
    "kind": "RESIZE",
-   "decision_close": 26095.0
+   "fill_open": 26087.0,
+   "decision_close": 26095.0,
+   "trading_cost_USD": 9.359697519795255,
+   "realised_pnl_USD": 0.0
+  },
+  {
+   "instrument": "GAS",
+   "contract": "GAS-2027G",
+   "action": "SELL",
+   "quantity": 1.0,
+   "kind": "ROLL_IN",
+   "fill_open": 1020.0,
+   "decision_close": 1008.0,
+   "trading_cost_USD": 27.5,
+   "realised_pnl_USD": 0.0
+  },
+  {
+   "instrument": "GAS",
+   "contract": "GAS-2027F",
+   "action": "BUY",
+   "quantity": 1.0,
+   "kind": "ROLL_OUT",
+   "fill_open": 1020.0,
+   "decision_close": 1008.0,
+   "trading_cost_USD": 27.5,
+   "realised_pnl_USD": 1050.0
   },
   {
    "instrument": "KC",
@@ -412,7 +137,10 @@
    "action": "BUY",
    "quantity": 3.0,
    "kind": "RESIZE",
-   "decision_close": 286.35
+   "fill_open": 286.4,
+   "decision_close": 286.35,
+   "trading_cost_USD": 63.75,
+   "realised_pnl_USD": -14060.33653846148
   },
   {
    "instrument": "LE",
@@ -420,7 +148,10 @@
    "action": "SELL",
    "quantity": 8.0,
    "kind": "RESIZE",
-   "decision_close": 225.075
+   "fill_open": 224.85,
+   "decision_close": 225.075,
+   "trading_cost_USD": 100.0,
+   "realised_pnl_USD": 0.0
   },
   {
    "instrument": "LFT9",
@@ -428,7 +159,10 @@
    "action": "BUY",
    "quantity": 7.0,
    "kind": "RESIZE",
-   "decision_close": 10803.5
+   "fill_open": 10799.5,
+   "decision_close": 10803.5,
+   "trading_cost_USD": 44.722216583468914,
+   "realised_pnl_USD": 0.0
   },
   {
    "instrument": "LLG",
@@ -436,7 +170,10 @@
    "action": "BUY",
    "quantity": 10.0,
    "kind": "RESIZE",
-   "decision_close": 87.88
+   "fill_open": 87.86,
+   "decision_close": 87.88,
+   "trading_cost_USD": 95.83332125029052,
+   "realised_pnl_USD": 0.0
   },
   {
    "instrument": "NG",
@@ -444,7 +181,10 @@
    "action": "SELL",
    "quantity": 6.0,
    "kind": "RESIZE",
-   "decision_close": 3.499
+   "fill_open": 3.494,
+   "decision_close": 3.499,
+   "trading_cost_USD": 45.0,
+   "realised_pnl_USD": -28786.034470097118
   },
   {
    "instrument": "NIY",
@@ -452,7 +192,10 @@
    "action": "BUY",
    "quantity": 2.0,
    "kind": "RESIZE",
-   "decision_close": 61545.0
+   "fill_open": 61590.0,
+   "decision_close": 61545.0,
+   "trading_cost_USD": 37.11365200444849,
+   "realised_pnl_USD": 0.0
   },
   {
    "instrument": "PL",
@@ -460,7 +203,10 @@
    "action": "BUY",
    "quantity": 4.0,
    "kind": "RESIZE",
-   "decision_close": 1315.7
+   "fill_open": 1321.5,
+   "decision_close": 1315.7,
+   "trading_cost_USD": 30.0,
+   "realised_pnl_USD": 37016.856909716145
   },
   {
    "instrument": "RS",
@@ -468,7 +214,10 @@
    "action": "SELL",
    "quantity": 58.0,
    "kind": "RESIZE",
-   "decision_close": 787.7
+   "fill_open": 786.3,
+   "decision_close": 787.7,
+   "trading_cost_USD": 262.08206402632345,
+   "realised_pnl_USD": 0.0
   },
   {
    "instrument": "SB",
@@ -476,7 +225,10 @@
    "action": "SELL",
    "quantity": 7.0,
    "kind": "RESIZE",
-   "decision_close": 17.56
+   "fill_open": 17.52,
+   "decision_close": 17.56,
+   "trading_cost_USD": 56.699999999999996,
+   "realised_pnl_USD": 0.0
   },
   {
    "instrument": "SR3",
@@ -484,7 +236,10 @@
    "action": "SELL",
    "quantity": 131.0,
    "kind": "RESIZE",
-   "decision_close": 95.375
+   "fill_open": 95.37,
+   "decision_close": 95.375,
+   "trading_cost_USD": 736.875,
+   "realised_pnl_USD": -9755.622568313982
   },
   {
    "instrument": "UB",
@@ -492,7 +247,10 @@
    "action": "BUY",
    "quantity": 2.0,
    "kind": "RESIZE",
-   "decision_close": 107.5625
+   "fill_open": 107.5,
+   "decision_close": 107.5625,
+   "trading_cost_USD": 36.25,
+   "realised_pnl_USD": 0.0
   },
   {
    "instrument": "YAP4",
@@ -500,7 +258,10 @@
    "action": "SELL",
    "quantity": 9.0,
    "kind": "RESIZE",
-   "decision_close": 8868.0
+   "fill_open": 8907.0,
+   "decision_close": 8868.0,
+   "trading_cost_USD": 93.38289427915836,
+   "realised_pnl_USD": 0.0
   },
   {
    "instrument": "ZB",
@@ -508,7 +269,10 @@
    "action": "SELL",
    "quantity": 17.0,
    "kind": "RESIZE",
-   "decision_close": 106.125
+   "fill_open": 106.0938,
+   "decision_close": 106.125,
+   "trading_cost_USD": 308.125,
+   "realised_pnl_USD": -27602.894432773075
   },
   {
    "instrument": "ZL",
@@ -516,7 +280,10 @@
    "action": "BUY",
    "quantity": 1.0,
    "kind": "RESIZE",
-   "decision_close": 59.17
+   "fill_open": 59.1,
+   "decision_close": 59.17,
+   "trading_cost_USD": 5.5,
+   "realised_pnl_USD": 0.0
   },
   {
    "instrument": "ZM",
@@ -524,7 +291,10 @@
    "action": "SELL",
    "quantity": 5.0,
    "kind": "RESIZE",
-   "decision_close": 350.5
+   "fill_open": 350.6,
+   "decision_close": 350.5,
+   "trading_cost_USD": 37.5,
+   "realised_pnl_USD": 0.0
   },
   {
    "instrument": "ZS",
@@ -532,7 +302,10 @@
    "action": "SELL",
    "quantity": 8.0,
    "kind": "RESIZE",
-   "decision_close": 1294.25
+   "fill_open": 1293.0,
+   "decision_close": 1294.25,
+   "trading_cost_USD": 70.0,
+   "realised_pnl_USD": 5046.0317460317465
   },
   {
    "instrument": "ZT",
@@ -540,7 +313,10 @@
    "action": "BUY",
    "quantity": 46.0,
    "kind": "RESIZE",
-   "decision_close": 101.7422
+   "fill_open": 101.7266,
+   "decision_close": 101.7422,
+   "trading_cost_USD": 294.63,
+   "realised_pnl_USD": 14706.186185329329
   },
   {
    "instrument": "ZW",
@@ -548,7 +324,220 @@
    "action": "SELL",
    "quantity": 29.0,
    "kind": "RESIZE",
-   "decision_close": 557.5
+   "fill_open": 557.0,
+   "decision_close": 557.5,
+   "trading_cost_USD": 253.75,
+   "realised_pnl_USD": 0.0
+  }
+ ],
+ "pending": [
+  {
+   "instrument": "6J",
+   "contract": "6J-2027H",
+   "action": "SELL",
+   "quantity": 21.0,
+   "kind": "RESIZE",
+   "decision_close": 0.62285
+  },
+  {
+   "instrument": "6M",
+   "contract": "6M-2027H",
+   "action": "SELL",
+   "quantity": 15.0,
+   "kind": "RESIZE",
+   "decision_close": 0.0499
+  },
+  {
+   "instrument": "BRN",
+   "contract": "BRN-2027H",
+   "action": "BUY",
+   "quantity": 2.0,
+   "kind": "RESIZE",
+   "decision_close": 91.34
+  },
+  {
+   "instrument": "CC",
+   "contract": "CC-2027H",
+   "action": "BUY",
+   "quantity": 5.0,
+   "kind": "RESIZE",
+   "decision_close": 5752.0
+  },
+  {
+   "instrument": "EUA",
+   "contract": "EUA-2027Z",
+   "action": "SELL",
+   "quantity": 1.0,
+   "kind": "RESIZE",
+   "decision_close": 88.86
+  },
+  {
+   "instrument": "FDAX9",
+   "contract": "FDAX9-2027H",
+   "action": "SELL",
+   "quantity": 6.0,
+   "kind": "RESIZE",
+   "decision_close": 26293.0
+  },
+  {
+   "instrument": "FESX9",
+   "contract": "FESX9-2027H",
+   "action": "BUY",
+   "quantity": 14.0,
+   "kind": "RESIZE",
+   "decision_close": 6233.0
+  },
+  {
+   "instrument": "FGBL9",
+   "contract": "FGBL9-2027H",
+   "action": "SELL",
+   "quantity": 27.0,
+   "kind": "RESIZE",
+   "decision_close": 123.4
+  },
+  {
+   "instrument": "GAS",
+   "contract": "GAS-2027G",
+   "action": "BUY",
+   "quantity": 1.0,
+   "kind": "CLOSE",
+   "decision_close": 1040.0
+  },
+  {
+   "instrument": "GF",
+   "contract": "GF-2027H",
+   "action": "BUY",
+   "quantity": 3.0,
+   "kind": "RESIZE",
+   "decision_close": 320.75
+  },
+  {
+   "instrument": "HO",
+   "contract": "HO-2027G",
+   "action": "BUY",
+   "quantity": 1.0,
+   "kind": "RESIZE",
+   "decision_close": 3.429
+  },
+  {
+   "instrument": "KC",
+   "contract": "KC-2027H",
+   "action": "BUY",
+   "quantity": 1.0,
+   "kind": "RESIZE",
+   "decision_close": 280.4
+  },
+  {
+   "instrument": "LE",
+   "contract": "LE-2027G",
+   "action": "BUY",
+   "quantity": 8.0,
+   "kind": "RESIZE",
+   "decision_close": 224.175
+  },
+  {
+   "instrument": "LFT9",
+   "contract": "LFT9-2027H",
+   "action": "SELL",
+   "quantity": 40.0,
+   "kind": "RESIZE",
+   "decision_close": 10846.5
+  },
+  {
+   "instrument": "PL",
+   "contract": "PL-2027F",
+   "action": "SELL",
+   "quantity": 3.0,
+   "kind": "RESIZE",
+   "decision_close": 1303.5
+  },
+  {
+   "instrument": "RS",
+   "contract": "RS-2027H",
+   "action": "SELL",
+   "quantity": 66.0,
+   "kind": "RESIZE",
+   "decision_close": 781.9
+  },
+  {
+   "instrument": "SR3",
+   "contract": "SR3-2027H",
+   "action": "SELL",
+   "quantity": 49.0,
+   "kind": "RESIZE",
+   "decision_close": 95.37
+  },
+  {
+   "instrument": "SXF",
+   "contract": "SXF-2027H",
+   "action": "SELL",
+   "quantity": 1.0,
+   "kind": "RESIZE",
+   "decision_close": 2077.8
+  },
+  {
+   "instrument": "UB",
+   "contract": "UB-2027H",
+   "action": "SELL",
+   "quantity": 7.0,
+   "kind": "RESIZE",
+   "decision_close": 107.375
+  },
+  {
+   "instrument": "YAP4",
+   "contract": "YAP4-2027H",
+   "action": "SELL",
+   "quantity": 6.0,
+   "kind": "RESIZE",
+   "decision_close": 8877.0
+  },
+  {
+   "instrument": "ZB",
+   "contract": "ZB-2027H",
+   "action": "SELL",
+   "quantity": 22.0,
+   "kind": "RESIZE",
+   "decision_close": 106.0
+  },
+  {
+   "instrument": "ZL",
+   "contract": "ZL-2027H",
+   "action": "SELL",
+   "quantity": 1.0,
+   "kind": "RESIZE",
+   "decision_close": 58.47
+  },
+  {
+   "instrument": "ZM",
+   "contract": "ZM-2027H",
+   "action": "SELL",
+   "quantity": 9.0,
+   "kind": "RESIZE",
+   "decision_close": 341.4
+  },
+  {
+   "instrument": "ZN",
+   "contract": "ZN-2027H",
+   "action": "SELL",
+   "quantity": 32.0,
+   "kind": "RESIZE",
+   "decision_close": 105.9844
+  },
+  {
+   "instrument": "ZS",
+   "contract": "ZS-2027H",
+   "action": "SELL",
+   "quantity": 7.0,
+   "kind": "RESIZE",
+   "decision_close": 1266.5
+  },
+  {
+   "instrument": "ZT",
+   "contract": "ZT-2027H",
+   "action": "BUY",
+   "quantity": 16.0,
+   "kind": "RESIZE",
+   "decision_close": 101.7578
   }
  ],
  "outstanding": []
